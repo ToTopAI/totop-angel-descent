@@ -1,0 +1,74 @@
+[
+  {
+    "source": "reference\\bell.mp3",
+    "author": "Mxsmanic",
+    "page": "https://freesound.org/people/Mxsmanic/sounds/139110/",
+    "url": "https://cdn.freesound.org/previews/139/139110_630368-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "334375f2faf83f5df1dd60c10a479956553dede25b960c9b7adab67db8443043"
+  },
+  {
+    "source": "reference\\bell2.mp3",
+    "author": "NachtmahrTV",
+    "page": "https://freesound.org/people/NachtmahrTV/sounds/556702/",
+    "url": "https://cdn.freesound.org/previews/556/556702_5620304-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "602d30eca52197d10a05e187271b84f573d992c48d295a823a1d7132955de74d"
+  },
+  {
+    "source": "reference\\coo.mp3",
+    "author": "TRP",
+    "page": "https://freesound.org/people/TRP/sounds/616623/",
+    "url": "https://cdn.freesound.org/previews/616/616623_97550-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "ddba73882144baa46e002d3d393d3169b149134544d4b4ead976ea1f07bdcf73"
+  },
+  {
+    "source": "reference\\flaps.mp3",
+    "author": "zouzmusic",
+    "page": "https://freesound.org/people/zouzmusic/sounds/414671/",
+    "url": "https://cdn.freesound.org/previews/414/414671_6651484-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "27905de95b55bc8dc8ff0f2a778e984dedafeae19955327052aef6960217c1af"
+  },
+  {
+    "source": "reference\\boots.mp3",
+    "author": "TRP",
+    "page": "https://freesound.org/people/TRP/sounds/616615/",
+    "url": "https://cdn.freesound.org/previews/616/616615_97550-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "f679582c5a4086175a301ab9f4ebf5006b5f57fd18e5aee65ce49509637b31c8"
+  },
+  {
+    "source": "reference\\shoe.mp3",
+    "author": "diacrusan",
+    "page": "https://freesound.org/people/diacrusan/sounds/883943/",
+    "url": "https://cdn.freesound.org/previews/883/883943_15642933-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "d860f831393355a7f36c430001b258043c8b1dfa5641f1c8d7de2e391d0b4022"
+  },
+  {
+    "source": "reference\\abbey.mp3",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/648945/",
+    "url": "https://cdn.freesound.org/previews/648/648945_9250976-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "eaf7cd13e704b975935f80fcc9d56cf13f1fd42ec0d9cab33d8798eac9c7e928"
+  },
+  {
+    "source": "reference\\church.mp3",
+    "author": "jmuehlhans",
+    "page": "https://freesound.org/people/jmuehlhans/sounds/220752/",
+    "url": "https://cdn.freesound.org/previews/220/220752_3847866-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "aa6c4a9966bc77bfbdc61a345d053c9fcb3800346264f08156c76956032a5bd3"
+  },
+  {
+    "source": "reference\\vowels.mp3",
+    "author": "Breviceps",
+    "page": "https://freesound.org/people/Breviceps/sounds/444491/",
+    "url": "https://cdn.freesound.org/previews/444/444491_9159316-hq.mp3",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "6ee2b2b3db396c81ed6544f254b8470c6293e1d0eb349e7f896f1aa2ad8e5f83"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "inputs": [
+    "renders/negative_2160.mp4",
+    "mix/mix_10s.wav"
+  ],
+  "filtergraph": "filtergraphs/short.ffgraph",
+  "output": "deliver/天使降临_10秒_1080p.mp4",
+  "work_dir": "review/short/export",
+  "video_map": "[vout]",
+  "audio_map": "[aout]",
+  "video": {
+    "codec": "libx264",
+    "args": [
+      "-crf",
+      "13.8",
+      "-preset",
+      "slow",
+      "-tune",
+      "film",
+      "-threads",
+      "14",
+      "-profile:v",
+      "high",
+      "-level:v",
+      "4.1",
+      "-g",
+      "48",
+      "-maxrate",
+      "35M",
+      "-bufsize",
+      "43M",
+      "-chroma_sample_location",
+      "left",
+      "-colorspace",
+      "bt709",
+      "-color_primaries",
+      "bt709",
+      "-color_trc",
+      "bt709",
+      "-color_range",
+      "tv",
+      "-metadata",
+      "title=天使降临 | Do Not Be Afraid • 10s",
+      "-metadata:s:v:0",
+      "handler_name=Picture",
+      "-metadata:s:a:0",
+      "handler_name=Stereo",
+      "-video_track_timescale",
+      "24000"
+    ],
+    "pixel_format": "yuv420p",
+    "fps": "24",
+    "width": 1080,
+    "height": 1920
+  },
+  "audio": {
+    "codec": "aac",
+    "args": [
+      "-b:a",
+      "320k",
+      "-ac",
+      "2"
+    ],
+    "sample_rate": 48000
+  },
+  "validation": {
+    "duration": 10.0,
+    "duration_tolerance": 0.021,
+    "codec": "h264",
+    "profile": "High",
+    "pixel_formats": [
+      "yuv420p"
+    ],
+    "lufs": -16.0,
+    "true_peak": -1.5,
+    "loudness_range": 11
+  }
+}

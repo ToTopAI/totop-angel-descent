@@ -1,0 +1,4 @@
+[0:v:0]trim=start_frame=0:end_frame=672,setpts=PTS-STARTPTS,
+zscale=w=2160:h=3840:filter=lanczos:param_a=3:dither=error_diffusion:rangein=limited:range=limited:chromal=left,
+format=yuv420p,setsar=1,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vout];
+[1:a:0]atrim=start_sample=0:end_sample=1344000,asetpts=PTS-STARTPTS[aout]

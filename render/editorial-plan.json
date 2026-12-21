@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "brief": {
+    "title": "天使降临 / DO NOT BE AFRAID",
+    "destination": "海外社交媒体竖屏样片",
+    "purpose": "第一人称仰望与城市远景接力表现同一只六翼生物。沿用 C 版构图和约 500 公里的故事设定，以塔尖和城市作为视觉参照。",
+    "tone": "美丽、庄严、令人不安",
+    "mustKeep": [
+      "C 版的巨羽、琥珀色虹膜与云层关系",
+      "教堂尖塔十字架提供稳定参照",
+      "最后切至城市上空"
+    ],
+    "mustAvoid": [
+      "人物出镜",
+      "画面字幕、对白与水印",
+      "调用视频生成模型"
+    ]
+  },
+  "delivery": {
+    "fps": 24,
+    "width": 1080,
+    "height": 1920,
+    "targetDurationSeconds": 28,
+    "colorspace": "BT.709",
+    "outputs": [
+      "finish_film.json",
+      "finish_master.json",
+      "finish_short.json"
+    ],
+    "source": "renders/negative_2160.mp4",
+    "notes": "先以 2160 × 3840、10 位 4:4:4、24 fps 制作 28 秒中间片。发布版采用 H.264 High、AAC 双声道、SDR BT.709，均在本地完成。"
+  },
+  "sources": [
+    "review/sources/source-report.json",
+    "review/audio/source-report.json"
+  ],
+  "outputBeats": [
+    {
+      "id": "walk",
+      "first": 0,
+      "endExclusive": 80,
+      "goal": "走出拱廊，近处石柱擦过镜头，门旁自行车交代尺度。"
+    },
+    {
+      "id": "spire",
+      "first": 80,
+      "endExclusive": 180,
+      "goal": "沿着门拱和玫瑰窗仰望，钟响，鸽群起飞。"
+    },
+    {
+      "id": "shadow",
+      "first": 180,
+      "endExclusive": 282,
+      "goal": "阴影落在钟楼，云间出现一根巨羽。"
+    },
+    {
+      "id": "pinion",
+      "first": 282,
+      "endExclusive": 407,
+      "goal": "第二次仰头，云层间漂浮的羽翼占满天空。"
+    },
+    {
+      "id": "track",
+      "first": 407,
+      "endExclusive": 506,
+      "goal": "羽毛分开，金色巨眼睁开，视线跟着鸽群。"
+    },
+    {
+      "id": "look",
+      "first": 506,
+      "endExclusive": 570,
+      "goal": "声场抽空，视线转向观众，镜头后退。"
+    },
+    {
+      "id": "wide",
+      "first": 570,
+      "endExclusive": 672,
+      "goal": "切到大远景，六翼浮在城区上空，城市反衬尺度。"
+    }
+  ],
+  "synchronization": [
+    "按 48 kHz 同步，24 fps 每帧对应 2000 个音频采样。",
+    "钟击与鸽群离塔、眼动与撤步、切换远景时的空气冲击均独立对齐。"
+  ],
+  "tracks": [
+    "立面与地面几何、塔尖、鸽群、眼球、羽翼、环境与城市",
+    "教堂钟与石板脚步、鸽群和风声",
+    "原创铺底、和声与空间混响。综合响度约 -16 LUFS，真峰值控制在 -1.5 dBTP 附近。"
+  ],
+  "reviewMarkers": [
+    0,
+    2,
+    4,
+    5.6,
+    7,
+    9.5,
+    12,
+    15,
+    17,
+    18,
+    20,
+    21.8,
+    22.5,
+    23.6,
+    23.85,
+    25.4,
+    27.25
+  ],
+  "reviewRanges": [
+    [
+      3.35,
+      5.6
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      16,
+      21
+    ],
+    [
+      21,
+      24
+    ],
+    [
+      23.6,
+      28
+    ]
+  ],
+  "edits": [
+    {
+      "id": "film",
+      "name": "完整叙事版",
+      "startIndex": 0,
+      "endIndexExclusive": 672,
+      "outputFps": 24,
+      "outStart": 0,
+      "mix": "mix/mix_v02.wav",
+      "cuts": [
+        570
+      ],
+      "lengthSeconds": 28
+    },
+    {
+      "id": "short",
+      "name": "睁眼短版",
+      "startIndex": 420,
+      "endIndexExclusive": 660,
+      "outputFps": 24,
+      "outStart": 0,
+      "mix": "mix/mix_10s.wav",
+      "cuts": [
+        150
+      ],
+      "lengthSeconds": 10,
+      "notes": "从羽毛分开起，保留追视、回望、撤步和六翼全景。另写片头钟声与冲击，收短远景混响。"
+    }
+  ]
+}
