@@ -19,6 +19,7 @@ One feather eclipses a cathedral. One eye follows a flock of pigeons. Then it lo
 | [渲染工程说明](render/README.md) · [Python](render/src) · [GLSL](render/shaders) | 两组摄影机、程序化云层、羽毛、角膜、鸽群、城市与音频制作 |
 | [声音与素材来源](render/docs/声音与素材.md) · [剪辑计划](render/editorial-plan.json) | 录音来源、合成配乐、分轨与合成顺序 |
 | [无字封面](stills) · [审片记录](render/docs/审片记录.md) | 4K 剧照、分镜对照、时间线和声音数据 |
+| [制作过程](development) · [校验清单](SHA256SUMS.txt) | 初剪画面对照、早期渲染器和下载文件的校验值 |
 
 ## 使用工程
 
